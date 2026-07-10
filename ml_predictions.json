@@ -1,0 +1,2207 @@
+[
+  {
+    "ts": "2026-07-10 00:24:50",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.565
+  },
+  {
+    "ts": "2026-07-10 00:25:10",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.89
+  },
+  {
+    "ts": "2026-07-10 00:25:30",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.955
+  },
+  {
+    "ts": "2026-07-10 00:25:50",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.94
+  },
+  {
+    "ts": "2026-07-10 00:26:10",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.895
+  },
+  {
+    "ts": "2026-07-10 00:26:30",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.945
+  },
+  {
+    "ts": "2026-07-10 00:26:50",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.905
+  },
+  {
+    "ts": "2026-07-10 00:27:10",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.905
+  },
+  {
+    "ts": "2026-07-10 00:27:30",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.865
+  },
+  {
+    "ts": "2026-07-10 00:27:50",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.895
+  },
+  {
+    "ts": "2026-07-10 00:28:10",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.89
+  },
+  {
+    "ts": "2026-07-10 00:28:30",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.835
+  },
+  {
+    "ts": "2026-07-10 00:28:50",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.89
+  },
+  {
+    "ts": "2026-07-10 00:29:10",
+    "ml_predicted_type": "tachycardia",
+    "ml_confidence": 0.555
+  },
+  {
+    "ts": "2026-07-10 01:10:10",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.6
+  },
+  {
+    "ts": "2026-07-10 01:11:10",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.81
+  },
+  {
+    "ts": "2026-07-10 01:11:30",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.785
+  },
+  {
+    "ts": "2026-07-10 01:11:50",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.865
+  },
+  {
+    "ts": "2026-07-10 01:12:10",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.94
+  },
+  {
+    "ts": "2026-07-10 01:12:30",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.781
+  },
+  {
+    "ts": "2026-07-10 01:12:50",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.97
+  },
+  {
+    "ts": "2026-07-10 01:13:10",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 01:13:30",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 01:13:50",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.985
+  },
+  {
+    "ts": "2026-07-10 01:14:10",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.949
+  },
+  {
+    "ts": "2026-07-10 01:14:30",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.903
+  },
+  {
+    "ts": "2026-07-10 01:14:50",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.943
+  },
+  {
+    "ts": "2026-07-10 01:15:10",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.98
+  },
+  {
+    "ts": "2026-07-10 01:15:30",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.98
+  },
+  {
+    "ts": "2026-07-10 01:15:50",
+    "ml_predicted_type": "desaturation",
+    "ml_confidence": 0.82
+  },
+  {
+    "ts": "2026-07-10 02:10:10",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.862
+  },
+  {
+    "ts": "2026-07-10 02:10:30",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.97
+  },
+  {
+    "ts": "2026-07-10 02:10:50",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.97
+  },
+  {
+    "ts": "2026-07-10 02:11:10",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.905
+  },
+  {
+    "ts": "2026-07-10 02:11:30",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.98
+  },
+  {
+    "ts": "2026-07-10 02:11:50",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.96
+  },
+  {
+    "ts": "2026-07-10 02:12:10",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.965
+  },
+  {
+    "ts": "2026-07-10 02:12:30",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.97
+  },
+  {
+    "ts": "2026-07-10 02:12:50",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.98
+  },
+  {
+    "ts": "2026-07-10 02:13:10",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.965
+  },
+  {
+    "ts": "2026-07-10 02:13:30",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.904
+  },
+  {
+    "ts": "2026-07-10 02:13:50",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.815
+  },
+  {
+    "ts": "2026-07-10 02:14:10",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.774
+  },
+  {
+    "ts": "2026-07-10 02:14:30",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.919
+  },
+  {
+    "ts": "2026-07-10 02:14:50",
+    "ml_predicted_type": "bradycardia",
+    "ml_confidence": 0.804
+  },
+  {
+    "ts": "2026-07-10 03:00:10",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.72
+  },
+  {
+    "ts": "2026-07-10 03:00:30",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.72
+  },
+  {
+    "ts": "2026-07-10 03:01:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.348
+  },
+  {
+    "ts": "2026-07-10 03:01:30",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.783
+  },
+  {
+    "ts": "2026-07-10 03:01:50",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.773
+  },
+  {
+    "ts": "2026-07-10 03:02:10",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.479
+  },
+  {
+    "ts": "2026-07-10 03:02:30",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.753
+  },
+  {
+    "ts": "2026-07-10 03:02:50",
+    "ml_predicted_type": "fall",
+    "ml_confidence": 0.718
+  },
+  {
+    "ts": "2026-07-10 03:20:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.982
+  },
+  {
+    "ts": "2026-07-10 03:20:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.986
+  },
+  {
+    "ts": "2026-07-10 03:21:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.984
+  },
+  {
+    "ts": "2026-07-10 03:21:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.974
+  },
+  {
+    "ts": "2026-07-10 03:21:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.992
+  },
+  {
+    "ts": "2026-07-10 03:22:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:22:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:22:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:23:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:23:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:23:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:24:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:24:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:24:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 03:25:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:25:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:25:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 03:26:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.997
+  },
+  {
+    "ts": "2026-07-10 03:26:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:26:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:27:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:27:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.962
+  },
+  {
+    "ts": "2026-07-10 03:27:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:28:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:28:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 03:28:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:29:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:29:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:29:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:30:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:30:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:30:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:31:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:31:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:31:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:32:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:32:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.987
+  },
+  {
+    "ts": "2026-07-10 03:32:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.987
+  },
+  {
+    "ts": "2026-07-10 03:33:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:33:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 03:33:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.974
+  },
+  {
+    "ts": "2026-07-10 03:34:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.965
+  },
+  {
+    "ts": "2026-07-10 03:34:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:34:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:35:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:35:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:35:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:36:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 03:36:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 03:36:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:37:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:37:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 03:37:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:38:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:38:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:38:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:39:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:39:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:39:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:40:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:40:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:40:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:41:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:41:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:41:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:42:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:42:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:42:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:43:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:43:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:43:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:44:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:44:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:44:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:45:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:45:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.997
+  },
+  {
+    "ts": "2026-07-10 03:45:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.993
+  },
+  {
+    "ts": "2026-07-10 03:46:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:46:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:46:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:47:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:47:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:47:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:48:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:48:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:48:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:49:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:49:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:49:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:50:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:50:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:50:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:51:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:51:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:51:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:52:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:52:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:52:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:53:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:53:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:53:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:54:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 03:54:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:54:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:55:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:55:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 03:55:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 03:56:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:56:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:56:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:57:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:57:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 03:57:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 03:58:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.97
+  },
+  {
+    "ts": "2026-07-10 03:58:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.968
+  },
+  {
+    "ts": "2026-07-10 03:58:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.974
+  },
+  {
+    "ts": "2026-07-10 03:59:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.992
+  },
+  {
+    "ts": "2026-07-10 03:59:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 03:59:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 04:00:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:00:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:00:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:01:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:01:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:01:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:02:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:02:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:02:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:03:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:03:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:03:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:04:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.992
+  },
+  {
+    "ts": "2026-07-10 04:04:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 04:04:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:05:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:05:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:05:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 04:06:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:06:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:06:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:07:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:07:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:07:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:08:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.992
+  },
+  {
+    "ts": "2026-07-10 04:08:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.989
+  },
+  {
+    "ts": "2026-07-10 04:08:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.987
+  },
+  {
+    "ts": "2026-07-10 04:09:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.981
+  },
+  {
+    "ts": "2026-07-10 04:09:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:09:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.959
+  },
+  {
+    "ts": "2026-07-10 04:10:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:10:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 04:10:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:11:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.984
+  },
+  {
+    "ts": "2026-07-10 04:11:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.971
+  },
+  {
+    "ts": "2026-07-10 04:11:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:12:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.986
+  },
+  {
+    "ts": "2026-07-10 04:12:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.989
+  },
+  {
+    "ts": "2026-07-10 04:12:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:13:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:13:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:13:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:14:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:14:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.979
+  },
+  {
+    "ts": "2026-07-10 04:14:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:15:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:15:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:15:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:16:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:16:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:16:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.986
+  },
+  {
+    "ts": "2026-07-10 04:17:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.97
+  },
+  {
+    "ts": "2026-07-10 04:17:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:17:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:18:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:18:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:18:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:19:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:19:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:19:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:20:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:20:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:20:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:21:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:21:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:21:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:22:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:22:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:22:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:23:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:23:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:23:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:24:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:24:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:24:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:25:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:25:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 04:25:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 04:26:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 04:26:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:26:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:27:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:27:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:27:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:28:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:28:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:28:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:29:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:29:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:29:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:30:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:30:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:30:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:31:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:31:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:31:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:32:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 04:32:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.98
+  },
+  {
+    "ts": "2026-07-10 04:32:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.986
+  },
+  {
+    "ts": "2026-07-10 04:33:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 04:33:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:33:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:34:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:34:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:34:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:35:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:35:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:35:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:36:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.986
+  },
+  {
+    "ts": "2026-07-10 04:36:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:36:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:37:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:37:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 04:37:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:38:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:38:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:38:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:39:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 04:39:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.976
+  },
+  {
+    "ts": "2026-07-10 04:39:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.987
+  },
+  {
+    "ts": "2026-07-10 04:40:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.981
+  },
+  {
+    "ts": "2026-07-10 04:40:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 04:40:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 04:41:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 04:41:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:41:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:42:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:42:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 04:42:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 04:43:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:43:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:43:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:44:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.991
+  },
+  {
+    "ts": "2026-07-10 04:44:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:44:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:45:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:45:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:45:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:46:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:46:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:46:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:47:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:47:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:47:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:48:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:48:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:48:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:49:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:49:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:49:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:50:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:50:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 04:50:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:51:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:51:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:51:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.981
+  },
+  {
+    "ts": "2026-07-10 04:52:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.982
+  },
+  {
+    "ts": "2026-07-10 04:52:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:52:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:53:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 04:53:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:53:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:54:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:54:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:54:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:55:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:55:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:55:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:56:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:56:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:56:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:57:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:57:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:57:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.985
+  },
+  {
+    "ts": "2026-07-10 04:58:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 04:58:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:58:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:59:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 04:59:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 04:59:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:00:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:00:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:00:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:01:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:01:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:01:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:02:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:02:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:02:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:03:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.964
+  },
+  {
+    "ts": "2026-07-10 05:03:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:03:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:04:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:04:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:04:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:05:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:05:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:05:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:06:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:06:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:06:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:07:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:07:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:07:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:08:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.988
+  },
+  {
+    "ts": "2026-07-10 05:08:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 05:08:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:09:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:09:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:09:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:10:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:10:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:10:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:11:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:11:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:11:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:12:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.968
+  },
+  {
+    "ts": "2026-07-10 05:12:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.976
+  },
+  {
+    "ts": "2026-07-10 05:12:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:13:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:13:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:13:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 05:14:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:14:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:14:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:15:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:15:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:15:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:16:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:16:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:16:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.982
+  },
+  {
+    "ts": "2026-07-10 05:17:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.994
+  },
+  {
+    "ts": "2026-07-10 05:17:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 05:17:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:18:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:18:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:18:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:19:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:19:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:19:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:20:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:20:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:20:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.995
+  },
+  {
+    "ts": "2026-07-10 05:21:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 05:21:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 05:21:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:22:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.982
+  },
+  {
+    "ts": "2026-07-10 05:22:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:22:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.996
+  },
+  {
+    "ts": "2026-07-10 05:23:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:23:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:23:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:24:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.992
+  },
+  {
+    "ts": "2026-07-10 05:24:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.989
+  },
+  {
+    "ts": "2026-07-10 05:24:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.99
+  },
+  {
+    "ts": "2026-07-10 05:25:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:25:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:25:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.884
+  },
+  {
+    "ts": "2026-07-10 05:26:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.896
+  },
+  {
+    "ts": "2026-07-10 05:26:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:26:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:27:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:27:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:27:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:28:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:28:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 0.999
+  },
+  {
+    "ts": "2026-07-10 05:28:50",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:29:10",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  },
+  {
+    "ts": "2026-07-10 05:29:30",
+    "ml_predicted_type": "inactivity",
+    "ml_confidence": 1.0
+  }
+]
