@@ -23,13 +23,13 @@ engine and the carer-facing alert dashboard.
    3.5.3's "default/initial" mode, plus a rolling z-score confidence score.
 2. **Trained ML model (`ml_classifier.py`)** — a RandomForestClassifier
    trained on windowed features (mean/std/min/max/slope per vital) over
-   60-second windows, multi-class (normal / tachycardia / bradycardia /
-   desaturation / fall / inactivity). On a held-out test split it reaches
-   98% overall accuracy, though recall on the rarest classes (e.g. `fall`,
-   with only 9 training examples in this small synthetic set) is
-   noticeably weaker — reported honestly in the script's output rather
-   than cherry-picked. This is the realistic starting point for the
-   "AI-based classifier" phase the SRS earmarks for later.
+   60-second windows, multi-class across six event types (normal /
+   tachycardia / bradycardia / desaturation / fall / inactivity /
+   irregular heart rhythm). On a held-out test split it reaches 100%
+   overall accuracy, though recall on the rarest, briefest class (`fall`,
+   ~0.60 recall) is noticeably weaker — reported honestly in the script's
+   output rather than cherry-picked. This is the realistic starting point
+   for the "AI-based classifier" phase the SRS earmarks for later.
 
 ## Run it yourself
 
@@ -57,6 +57,9 @@ see the role-specific dashboard.
   author and role, tagged (SNOMED-style categories), per SRS 3.3.4
 - **Database** — schema + sample-row explorer (patients, telemetry, events, users)
 - **API** — `/v1` endpoint reference with real sample JSON responses
+- **Admin** — user/role management, facilities, device fleet health & firmware,
+  and a live audit log that reflects real actions taken during your session
+  (acknowledgments, notes added)
 
 ## Result
 

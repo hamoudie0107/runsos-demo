@@ -38,6 +38,8 @@ THRESHOLDS = {
     "fall_stillness_sec": 15,  # seconds of near-zero motion after spike -> fall confirmed
     "inactivity_min": 120,  # minutes of low motion -> inactivity flag
     "motion_floor_g": 0.03,
+    "hr_variability_std": 10,  # rolling HR std above this -> possible irregular rhythm
+    "variability_sustain_sec": 60,
 }
 
 RAG = {"CRITICAL": "Red", "WARNING": "Amber", "NORMAL": "Green"}
@@ -143,6 +145,29 @@ def classify(df, freq_sec=5, thresholds=None):
                 "confidence": zscore_confidence(motion, s, e),
                 "suggested_tags": ["fall risk", "no movement post-impact"],
             })
+
+    # --- Irregular heart rhythm (variability-based, not mean-based) ---
+    win = max(2, th["variability_sustain_sec"] // freq_sec)
+    rolling_std = pd.Series(hr).rolling(win, min_periods=win).std().to_numpy()
+    var_mask = np.nan_to_num(rolling_std) > th["hr_variability_std"]
+    for s, e in _sustained_runs(var_mask, win):
+        # skip if this window overlaps an already-flagged HR event (avoid double-counting)
+        win_start_ts, win_end_ts = ts[s], ts[e - 1]
+        overlaps_existing = any(
+            ev["metric"] == "hr_bpm" and not (win_end_ts < np.datetime64(ev["start_ts"]) or win_start_ts > np.datetime64(ev["end_ts"]))
+            for ev in events
+        )
+        if overlaps_existing:
+            continue
+        events.append({
+            "type": "irregular_heart_rhythm",
+            "metric": "hr_bpm",
+            "severity": "WARNING",
+            "start_ts": str(ts[s]), "end_ts": str(ts[e - 1]),
+            "peak_value": round(float(rolling_std[s:e].max()), 1),
+            "confidence": zscore_confidence(hr, s, e),
+            "suggested_tags": ["possible AFib", "irregular beat-to-beat variability"],
+        })
 
     # --- Prolonged inactivity ---
     low_motion_mask = motion < th["motion_floor_g"]

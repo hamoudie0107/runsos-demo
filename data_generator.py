@@ -17,7 +17,7 @@ import json
 RNG = np.random.default_rng(42)
 
 
-def generate_patient_day(patient_id="P-104", hours=6, freq_sec=5, start_ts="2026-07-10T00:00:00"):
+def generate_patient_day(patient_id="P-104", hours=10, freq_sec=5, start_ts="2026-07-10T00:00:00"):
     """
     Generate `hours` of telemetry sampled every `freq_sec` seconds.
     Baseline vitals wander gently (normal physiological variability),
@@ -53,6 +53,9 @@ def generate_patient_day(patient_id="P-104", hours=6, freq_sec=5, start_ts="2026
             motion[s + spike_len:e] = np.abs(RNG.normal(0.01, 0.01, max(e - s - spike_len, 0)))
         elif kind == "inactivity":
             motion[s:e] = np.abs(RNG.normal(0.008, 0.004, e - s))
+        elif kind == "irregular_heart_rhythm":
+            # AFib-like: high beat-to-beat variability without a large mean shift
+            hr[s:e] += RNG.normal(0, 16, e - s)
         events_truth.append({
             "type": kind,
             "start_min": start_min,
@@ -66,6 +69,12 @@ def generate_patient_day(patient_id="P-104", hours=6, freq_sec=5, start_ts="2026
     inject(start_min=130, dur_min=5, kind="bradycardia")
     inject(start_min=180, dur_min=3, kind="fall")
     inject(start_min=200, dur_min=130, kind="inactivity")
+    inject(start_min=360, dur_min=4, kind="tachycardia")
+    inject(start_min=400, dur_min=5, kind="desaturation")
+    inject(start_min=440, dur_min=4, kind="bradycardia")
+    inject(start_min=470, dur_min=2, kind="fall")
+    inject(start_min=500, dur_min=6, kind="irregular_heart_rhythm")
+    inject(start_min=540, dur_min=5, kind="irregular_heart_rhythm")
 
     df = pd.DataFrame({
         "timestamp": t,

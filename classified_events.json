@@ -5,7 +5,7 @@
     "severity": "WARNING",
     "start_ts": "2026-07-10T00:25:00.000000",
     "end_ts": "2026-07-10T00:28:55.000000",
-    "peak_value": 127.0,
+    "peak_value": 121.1,
     "confidence": 0.99,
     "suggested_tags": [
       "exertion or stress response"
@@ -15,9 +15,9 @@
     "type": "desaturation",
     "metric": "spo2_pct",
     "severity": "CRITICAL",
-    "start_ts": "2026-07-10T01:12:00.000000",
+    "start_ts": "2026-07-10T01:11:55.000000",
     "end_ts": "2026-07-10T01:15:55.000000",
-    "peak_value": 87.2,
+    "peak_value": 86.5,
     "confidence": 0.85,
     "suggested_tags": [
       "possible hypoxia",
@@ -29,8 +29,8 @@
     "metric": "hr_bpm",
     "severity": "CRITICAL",
     "start_ts": "2026-07-10T02:10:00.000000",
-    "end_ts": "2026-07-10T02:14:55.000000",
-    "peak_value": 35.6,
+    "end_ts": "2026-07-10T02:14:35.000000",
+    "peak_value": 35.8,
     "confidence": 0.99,
     "suggested_tags": [
       "sustained bradycardia"
@@ -42,7 +42,7 @@
     "severity": "CRITICAL",
     "start_ts": "2026-07-10T03:00:00.000000",
     "end_ts": "2026-07-10T03:01:30.000000",
-    "peak_value": 3.98,
+    "peak_value": 3.54,
     "confidence": 0.99,
     "suggested_tags": [
       "fall risk",
@@ -53,13 +53,126 @@
     "type": "inactivity",
     "metric": "motion_g",
     "severity": "WARNING",
-    "start_ts": "2026-07-10T03:19:55.000000",
-    "end_ts": "2026-07-10T05:29:55.000000",
+    "start_ts": "2026-07-10T03:20:00.000000",
+    "end_ts": "2026-07-10T05:30:00.000000",
     "peak_value": 130.1,
-    "confidence": 0.27,
+    "confidence": 0.25,
     "suggested_tags": [
       "extended inactivity",
       "welfare check recommended"
+    ]
+  },
+  {
+    "type": "tachycardia",
+    "metric": "hr_bpm",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T06:00:00.000000",
+    "end_ts": "2026-07-10T06:03:55.000000",
+    "peak_value": 126.6,
+    "confidence": 0.99,
+    "suggested_tags": [
+      "exertion or stress response"
+    ]
+  },
+  {
+    "type": "desaturation",
+    "metric": "spo2_pct",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T06:41:35.000000",
+    "end_ts": "2026-07-10T06:42:10.000000",
+    "peak_value": 92.6,
+    "confidence": 0.62,
+    "suggested_tags": [
+      "monitor trend"
+    ]
+  },
+  {
+    "type": "desaturation",
+    "metric": "spo2_pct",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T06:42:20.000000",
+    "end_ts": "2026-07-10T06:44:55.000000",
+    "peak_value": 87.0,
+    "confidence": 0.76,
+    "suggested_tags": [
+      "possible hypoxia",
+      "GSR collapse risk"
+    ]
+  },
+  {
+    "type": "bradycardia",
+    "metric": "hr_bpm",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T07:20:00.000000",
+    "end_ts": "2026-07-10T07:22:20.000000",
+    "peak_value": 35.7,
+    "confidence": 0.99,
+    "suggested_tags": [
+      "sustained bradycardia"
+    ]
+  },
+  {
+    "type": "bradycardia",
+    "metric": "hr_bpm",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T07:22:30.000000",
+    "end_ts": "2026-07-10T07:23:55.000000",
+    "peak_value": 36.6,
+    "confidence": 0.36,
+    "suggested_tags": [
+      "sustained bradycardia"
+    ]
+  },
+  {
+    "type": "fall",
+    "metric": "motion_g",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T07:50:00.000000",
+    "end_ts": "2026-07-10T07:51:30.000000",
+    "peak_value": 3.91,
+    "confidence": 0.99,
+    "suggested_tags": [
+      "fall risk",
+      "no movement post-impact"
+    ]
+  },
+  {
+    "type": "irregular_heart_rhythm",
+    "metric": "hr_bpm",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T08:20:15.000000",
+    "end_ts": "2026-07-10T08:26:30.000000",
+    "peak_value": 18.9,
+    "confidence": 0.34,
+    "suggested_tags": [
+      "possible AFib",
+      "irregular beat-to-beat variability"
+    ]
+  },
+  {
+    "type": "irregular_heart_rhythm",
+    "metric": "hr_bpm",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T09:00:35.000000",
+    "end_ts": "2026-07-10T09:04:15.000000",
+    "peak_value": 21.5,
+    "confidence": 0.26,
+    "suggested_tags": [
+      "possible AFib",
+      "irregular beat-to-beat variability"
+    ]
+  },
+  {
+    "type": "irregular_heart_rhythm",
+    "metric": "hr_bpm",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T09:04:25.000000",
+    "end_ts": "2026-07-10T09:05:20.000000",
+    "peak_value": 13.3,
+    "confidence": 0.05,
+    "suggested_tags": [
+      "possible AFib",
+      "irregular beat-to-beat variability"
     ]
   }
 ]

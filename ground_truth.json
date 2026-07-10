@@ -28,5 +28,41 @@
     "start_min": 200,
     "duration_min": 130,
     "start_ts": "2026-07-10 03:20:00"
+  },
+  {
+    "type": "tachycardia",
+    "start_min": 360,
+    "duration_min": 4,
+    "start_ts": "2026-07-10 06:00:00"
+  },
+  {
+    "type": "desaturation",
+    "start_min": 400,
+    "duration_min": 5,
+    "start_ts": "2026-07-10 06:40:00"
+  },
+  {
+    "type": "bradycardia",
+    "start_min": 440,
+    "duration_min": 4,
+    "start_ts": "2026-07-10 07:20:00"
+  },
+  {
+    "type": "fall",
+    "start_min": 470,
+    "duration_min": 2,
+    "start_ts": "2026-07-10 07:50:00"
+  },
+  {
+    "type": "irregular_heart_rhythm",
+    "start_min": 500,
+    "duration_min": 6,
+    "start_ts": "2026-07-10 08:20:00"
+  },
+  {
+    "type": "irregular_heart_rhythm",
+    "start_min": 540,
+    "duration_min": 5,
+    "start_ts": "2026-07-10 09:00:00"
   }
 ]
