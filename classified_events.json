@@ -1,0 +1,65 @@
+[
+  {
+    "type": "tachycardia",
+    "metric": "hr_bpm",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T00:25:00.000000",
+    "end_ts": "2026-07-10T00:28:55.000000",
+    "peak_value": 127.0,
+    "confidence": 0.99,
+    "suggested_tags": [
+      "exertion or stress response"
+    ]
+  },
+  {
+    "type": "desaturation",
+    "metric": "spo2_pct",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T01:12:00.000000",
+    "end_ts": "2026-07-10T01:15:55.000000",
+    "peak_value": 87.2,
+    "confidence": 0.85,
+    "suggested_tags": [
+      "possible hypoxia",
+      "GSR collapse risk"
+    ]
+  },
+  {
+    "type": "bradycardia",
+    "metric": "hr_bpm",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T02:10:00.000000",
+    "end_ts": "2026-07-10T02:14:55.000000",
+    "peak_value": 35.6,
+    "confidence": 0.99,
+    "suggested_tags": [
+      "sustained bradycardia"
+    ]
+  },
+  {
+    "type": "fall",
+    "metric": "motion_g",
+    "severity": "CRITICAL",
+    "start_ts": "2026-07-10T03:00:00.000000",
+    "end_ts": "2026-07-10T03:01:30.000000",
+    "peak_value": 3.98,
+    "confidence": 0.99,
+    "suggested_tags": [
+      "fall risk",
+      "no movement post-impact"
+    ]
+  },
+  {
+    "type": "inactivity",
+    "metric": "motion_g",
+    "severity": "WARNING",
+    "start_ts": "2026-07-10T03:19:55.000000",
+    "end_ts": "2026-07-10T05:29:55.000000",
+    "peak_value": 130.1,
+    "confidence": 0.27,
+    "suggested_tags": [
+      "extended inactivity",
+      "welfare check recommended"
+    ]
+  }
+]
